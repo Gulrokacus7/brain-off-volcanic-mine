@@ -67,13 +67,13 @@ You need 50 Mining, a pickaxe, two free inventory slots, and 30 numulite per gam
 
 The next step is worked out from the state of the game each tick, so it recovers if you do something out of order.
 
-## Crossing tiles, lines and the Plugin Hub
+## Crossing tiles and lines
 
 RuneLite's old Volcanic Mine helper was
 [removed at Jagex's request](https://github.com/runelite/runelite/wiki/Rejected-or-Rolled-Back-Features). It drew the
 best tiles for crossing the lava and told you when to pray. The path lines and crossing tiles here come close to the
-first of those. They can be switched off in the settings, and all their drawing is in `RouteOverlay` and
-`RouteMinimapOverlay` so it can be taken out. Ask the RuneLite maintainers before submitting this with them in.
+first of those. Each can be switched off in the settings, and all their drawing is in `RouteOverlay` and
+`RouteMinimapOverlay`, apart from the rest.
 
 The lava in the mine is darkened a little, as it is very bright. "Darken lava" in the settings changes how much, and "Lava colour" gives it another tint.
 
